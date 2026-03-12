@@ -1348,7 +1348,6 @@ void flushdbCommand(client *c) {
 /* This command implements DEL and UNLINK. */
 void delGenericCommand(client *c, int lazy) {
     int numdel = 0, j;
-    usleep(500000);
     for (j = 1; j < c->argc; j++) {
         if (expireIfNeeded(c->db, c->argv[j], NULL, 0) == KEY_DELETED)
             continue;
@@ -1366,6 +1365,7 @@ void delGenericCommand(client *c, int lazy) {
 }
 
 void delCommand(client *c) {
+    usleep(500000);
     delGenericCommand(c,server.lazyfree_lazy_user_del);
 }
 
