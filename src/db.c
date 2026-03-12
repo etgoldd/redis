@@ -1364,6 +1364,10 @@ void delGenericCommand(client *c, int lazy) {
     addReplyLongLong(c,numdel);
 }
 
+void pastenCommand(client *c) {
+    addReplyLongLong(c, 42);
+}
+
 void delCommand(client *c) {
     delGenericCommand(c,server.lazyfree_lazy_user_del);
 }

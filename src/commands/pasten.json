@@ -1,0 +1,27 @@
+{
+    "PASTEN": {
+        "summary": "Returns magic value",
+        "complexity": "O(1)",
+        "group": "generic",
+        "since": "8.6.1",
+        "arity": -1,
+        "function": "pastenCommand",
+        "command_flags": [
+        ],
+        "acl_categories": [
+        ],
+        "command_tips": [
+            "REQUEST_POLICY:MULTI_SHARD",
+            "RESPONSE_POLICY:AGG_SUM"
+        ],
+        "key_specs": [
+        ],
+        "reply_schema": {
+            "description": "Pasten number",
+            "type": "integer",
+            "minimum": 0
+        },
+        "arguments": [
+        ]
+    }
+}
